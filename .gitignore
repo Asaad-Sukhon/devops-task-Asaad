@@ -1,0 +1,14 @@
+# Secrets and environment variables
+.env
+.env.*
+!.env.example
+secrets/
+
+# macOS files
+.DS_Store
+
+# Editor settings
+.vscode/
+
+# Logs
+*.log
