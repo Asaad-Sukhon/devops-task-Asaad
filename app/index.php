@@ -35,6 +35,9 @@ try {
 </head>
 <body>
     <h1>DevOps Take-Home Task</h1>
+    <?php if (getenv('APP_MESSAGE')): ?>
+    <p><?= htmlspecialchars(getenv('APP_MESSAGE')) ?></p>
+    <?php endif; ?>
 
     <p>Container hostname:
         <?= htmlspecialchars($hostname) ?>
