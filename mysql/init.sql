@@ -1,0 +1,7 @@
+CREATE TABLE IF NOT EXISTS visits (
+    id INT PRIMARY KEY,
+    visit_count BIGINT UNSIGNED NOT NULL DEFAULT 0
+);
+
+INSERT IGNORE INTO visits (id, visit_count)
+VALUES (1, 0);
