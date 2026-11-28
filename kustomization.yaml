@@ -15,7 +15,7 @@ configMapGenerator:
     literals:
       - DB_HOST=mysql
       - DB_NAME=visits
-      - APP_MESSAGE=Welcome to Kubernetes!
+      - APP_MESSAGE=Successfully deployed using GitOps and Argo CD!
 
   - name: mysql-init
     files:
