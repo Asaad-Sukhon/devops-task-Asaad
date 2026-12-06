@@ -23,7 +23,7 @@ spec:
             - name: MYSQL_DATABASE
               valueFrom:
                 configMapKeyRef:
-                  name: app-config
+                  name: db-config
                   key: DB_NAME
             - name: MYSQL_USER
               valueFrom:

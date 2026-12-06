@@ -22,12 +22,12 @@ spec:
             - name: DB_HOST
               valueFrom:
                 configMapKeyRef:
-                  name: app-config
+                  name: db-config
                   key: DB_HOST
             - name: DB_NAME
               valueFrom:
                 configMapKeyRef:
-                  name: app-config
+                  name: db-config
                   key: DB_NAME
             - name: APP_MESSAGE
               valueFrom:
