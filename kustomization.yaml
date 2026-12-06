@@ -4,11 +4,8 @@ kind: Kustomization
 namespace: devops
 
 resources:
-  - k8s/mysql-pvc.yaml
-  - k8s/mysql-deployment.yaml
-  - k8s/mysql-service.yaml
-  - k8s/app-deployment.yaml
-  - k8s/app-service.yaml
+  - k8s/base
+
 
 configMapGenerator:
   - name: app-config
