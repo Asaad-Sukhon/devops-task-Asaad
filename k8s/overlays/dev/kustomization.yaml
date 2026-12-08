@@ -15,3 +15,6 @@ configMapGenerator:
     behavior: merge
     literals:
       - APP_MESSAGE=Welcome to the Development Environment!
+
+patches:
+  - path: resources-patch.yaml
