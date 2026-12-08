@@ -7,3 +7,17 @@ resources:
   - mysql-service.yaml
   - app-deployment.yaml
   - app-service.yaml
+
+configMapGenerator:
+  - name: db-config
+    literals:
+      - DB_HOST=mysql
+      - DB_NAME=visits
+
+  - name: app-config
+    literals:
+      - APP_MESSAGE=Successfully deployed using GitOps and Argo CD!
+
+  - name: mysql-init
+    files:
+      - init.sql=init.sql
