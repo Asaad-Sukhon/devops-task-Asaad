@@ -1,0 +1,17 @@
+apiVersion: kustomize.config.k8s.io/v1beta1
+kind: Kustomization
+
+namespace: devops-prod
+
+resources:
+  - ../../base
+
+replicas:
+  - name: php-app
+    count: 3
+
+configMapGenerator:
+  - name: app-config
+    behavior: merge
+    literals:
+      - APP_MESSAGE=Welcome to the Production Environment!
