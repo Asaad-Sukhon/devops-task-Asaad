@@ -11,6 +11,8 @@ spec:
     metadata:
       labels:
         app: php-app
+      annotations:
+        demo-revision: "phase-2"
     spec:
       containers:
         - name: php
