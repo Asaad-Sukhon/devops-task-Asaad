@@ -5,6 +5,7 @@ namespace: devops-dev
 
 resources:
   - ../../base
+  - sealed-secret.yaml
 
 replicas:
   - name: php-app
